@@ -1,0 +1,37 @@
+[
+    {
+        "id": "alice",
+        "name": "Alice",
+        "photo": "woman.jpg",
+        "role": "faithful",
+        "status": "active"
+    },
+    {
+        "id": "ben",
+        "name": "Ben",
+        "photo": "man.jpg",
+        "role": "traitor",
+        "status": "active"
+    },
+    {
+        "id": "chloe",
+        "name": "Chloe",
+        "photo": "woman.jpg",
+        "role": "faithful",
+        "status": "active"
+    },
+    {
+        "id": "dan",
+        "name": "Dan",
+        "photo": "man.jpg",
+        "role": "faithful",
+        "status": "active"
+    },
+    {
+        "id": "emma",
+        "name": "Emma",
+        "photo": "woman.jpg",
+        "role": "faithful",
+        "status": "active"
+    }
+]

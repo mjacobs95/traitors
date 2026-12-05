@@ -3,8 +3,8 @@ PYTHON := .venv/bin/python
 .PHONY: install run reset
 
 install:
-	python3 -m venv .venv
-	.venv/bin/pip install -r requirements.txt
+	uv venv --python 3.12 .venv
+	uv pip install --python $(PYTHON) -r requirements.txt
 
 run:
 	$(PYTHON) app.py

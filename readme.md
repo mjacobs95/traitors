@@ -10,7 +10,7 @@ Photos go in `static/photos/` — filenames must match the `photo` field in `pla
 make install
 ```
 
-Creates a `.venv` and installs Flask.
+Requires [uv](https://docs.astral.sh/uv/). Creates a `.venv` (Python 3.12) and installs Flask.
 
 ## Run
 
